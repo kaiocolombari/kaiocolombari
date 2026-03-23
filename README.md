@@ -74,6 +74,6 @@ Tenho foco em criar soluções eficientes, escaláveis e bem estruturadas, sempr
 ## 🌐 Contato
 
 <p>
-  📱 WhatsApp: 5516991507072 <br/>
-  ✉️ Email: kaiocolombari2@gmail.com
+  📱 WhatsApp: +55 (16) 9 91507072 <br/>
+  ✉️ Email: kaio.colombari2@gmail.com
 </p>
