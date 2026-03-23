@@ -1,47 +1,79 @@
 <h1 align="center">👋 Olá, eu sou o Kaio!</h1>
-<h3 align="center">Estudante Técnico em Desenvolvimento de Sistemas | Focado em Back-End & Mobile</h3>
+<h3 align="center">Desenvolvedor Full-Stack | Construindo soluções completas do back-end ao mobile</h3>
 
 ---
 
 ## 🚀 Sobre mim
-- 📚 Atualmente cursando **Técnico em Desenvolvimento de Sistemas**
-- 🎯 Foco em **back-end** e **aplicações mobile**
-- 🌱 Aprendendo e praticando **JavaScript, TypeScript, Node.js, React e React Native**
-- 💡 Buscando constantemente novos desafios para evoluir minhas habilidades
-- 🤝 Aberto a colaborações em projetos acadêmicos e open-source
+
+Sou um **desenvolvedor full-stack** em constante evolução, com experiência no desenvolvimento de aplicações completas — desde a construção de APIs robustas até interfaces modernas e responsivas.
+
+Tenho foco em criar soluções eficientes, escaláveis e bem estruturadas, sempre buscando boas práticas de desenvolvimento, organização de código e melhoria contínua.
+
+* 💻 Atuação em **back-end, front-end e mobile**
+* 📚 Aprendizado contínuo e prática com projetos reais
+* 🎯 Interesse em desenvolvimento de sistemas completos e escaláveis
+* 🤝 Aberto a colaborações e novos desafios
 
 ---
 
 ## 🛠️ Tecnologias & Ferramentas
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+
+### 🔹 Back-End
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+</p>
+
+### 🔹 Front-End
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white" />
+</p>
+
+### 🔹 Mobile
+
+<p>
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" />
+</p>
+
+### 🔹 Banco de Dados
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white" />
+</p>
+
+### 🔹 Ferramentas
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
 </p>
 
 ---
 
 ## 📂 Principais Projetos
-- 🔹 [**App Mobile de Exemplo**](https://github.com/kaiocolombari/EletroAgro) → Aplicativo desenvolvido em **React Native**
-- 🔹 [**API com Python**](https://github.com/kaiocolombari/GraphPythonAPI) → API REST simples para aprendizado
-- 🔹 [**Sistema Acadêmico**](https://github.com/kaiocolombari/MobileBanco) → Projeto do curso técnico
+
+* 🔹 **App Mobile de Exemplo**
+  https://github.com/kaiocolombari/EletroAgro
+  Aplicativo mobile desenvolvido com **React Native**, focado em simular um ambiente real de uso, com navegação entre telas, consumo de dados e estrutura organizada de componentes.
+
+* 🔹 **API com Python**
+  https://github.com/kaiocolombari/GraphPythonAPI
+  API REST construída para fins de aprendizado, explorando conceitos como rotas, manipulação de dados, estruturação de endpoints e boas práticas no desenvolvimento back-end.
+
+* 🔹 **Sistema Acadêmico**
+  https://github.com/kaiocolombari/MobileBanco
+  Projeto desenvolvido durante o curso técnico, simulando um sistema completo com regras de negócio, integração entre front-end e back-end e organização de dados.
 
 ---
 
 ## 🌐 Contato
-<p align="left">
-  <a href="https://wa.me/5516991507072" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-  </a>
-  <a href="mailto:kaiocolombari.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
 
+<p>
+  📱 WhatsApp: 5516991507072 <br/>
+  ✉️ Email: kaiocolombari2@gmail.com
+</p>
