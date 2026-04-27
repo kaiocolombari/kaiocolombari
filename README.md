@@ -1,5 +1,5 @@
 <h1 align="center">👋 Olá, eu sou o Kaio!</h1>
-<h3 align="center">Desenvolvedor Full-Stack | Construindo soluções completas do back-end ao mobile</h3>
+<h3 align="center">Desenvolvedor Full-Stack</h3>
 
 ---
 
