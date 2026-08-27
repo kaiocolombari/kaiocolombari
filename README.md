@@ -21,6 +21,8 @@ Tenho foco em criar soluções eficientes, escaláveis e bem estruturadas, sempr
 ### 🔹 Back-End
 
 <p>
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat&logo=dotnet&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white" />
@@ -79,7 +81,4 @@ Tenho foco em criar soluções eficientes, escaláveis e bem estruturadas, sempr
 
 ## 🌐 Contato
 
-<p>
-  📱 WhatsApp: +55 (16) 9 91507072 <br/>
-  ✉️ Email: kaio.colombari2@gmail.com
-</p>
+<p> <a href="https://www.linkedin.com/in/kaio-gonzaga-3566413b4/" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /> </a> <a href="mailto:kaio.colombari2@gmail.com"> <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /> </a> <a href="https://wa.me/5516991507072" target="_blank"> <img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat&logo=whatsapp&logoColor=white" /> </a> </p>
